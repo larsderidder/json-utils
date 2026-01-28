@@ -7,8 +7,8 @@ JSON helpers for dataclasses and ISO8601 datetimes.
 Install from source:
 
 ```bash
-git clone <repo-url>
-cd <repo-name>
+git clone https://github.com/larsderidder/json-utils.git
+cd json-utils
 python -m venv .venv
 . .venv/bin/activate
 python -m pip install -U pip
